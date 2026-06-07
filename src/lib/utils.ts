@@ -1,7 +1,7 @@
 import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
 import { format, parseISO } from "date-fns";
-import type { JobStatus } from "@vedaai/shared";
+import type { JobStatus } from "./shared";
 
 export function cn(...inputs: ClassValue[]) {
   return twMerge(clsx(inputs));

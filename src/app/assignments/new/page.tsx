@@ -17,8 +17,8 @@ import {
   Menu
 } from 'lucide-react';
 import { z } from 'zod';
-import type { AssignmentInput, QuestionConfig, QuestionType } from '@vedaai/shared';
-import { assignmentInputSchema } from '@vedaai/shared';
+import type { AssignmentInput, QuestionConfig, QuestionType } from '@/lib/shared';
+import { assignmentInputSchema } from '@/lib/shared';
 
 import Sidebar from '@/components/Sidebar';
 import FileUpload from '@/components/FileUpload';

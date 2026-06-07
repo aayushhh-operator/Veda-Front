@@ -1,4 +1,4 @@
-import type { JobStatus } from '@vedaai/shared';
+import type { JobStatus } from '@/lib/shared';
 import { Badge } from '@/components/ui/badge';
 import { getStatusColor } from '@/lib/utils';
 import { Loader2 } from 'lucide-react';

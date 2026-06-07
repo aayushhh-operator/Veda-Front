@@ -1,4 +1,4 @@
-import type { QuestionConfig, QuestionType, DifficultyLevel } from '@vedaai/shared';
+import type { QuestionConfig, QuestionType, DifficultyLevel } from '@/lib/shared';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Trash2 } from 'lucide-react';

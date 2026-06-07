@@ -1,6 +1,6 @@
 import { create } from 'zustand';
 import { immer } from 'zustand/middleware/immer';
-import type { Assignment, AssignmentInput, WSMessage, GeneratedPaper } from '@vedaai/shared';
+import type { Assignment, AssignmentInput, WSMessage, GeneratedPaper } from '@/lib/shared';
 
 interface AssignmentStoreState {
   assignments: Assignment[];
@@ -124,7 +124,7 @@ export const useAssignmentStore = create<AssignmentStore>()(
       });
 
       try {
-        const wsUrl = `${WS_URL}/ws?assignmentId=${assignmentId}`;
+        const wsUrl = `${WS_URL}?assignmentId=${assignmentId}`;
         socket = new WebSocket(wsUrl);
 
         socket.onopen = () => {

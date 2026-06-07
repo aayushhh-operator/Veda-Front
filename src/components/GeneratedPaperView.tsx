@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { FileText, Download, Sparkles, RefreshCw, Printer } from 'lucide-react';
-import type { GeneratedPaper } from '@vedaai/shared';
+import type { GeneratedPaper } from '@/lib/shared';
 import { Button } from '@/components/ui/button';
 import { getPdfDownloadUrl } from '@/lib/api';
 

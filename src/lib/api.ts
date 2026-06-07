@@ -1,4 +1,4 @@
-import type { Assignment, AssignmentInput, GeneratedPaper } from '@vedaai/shared';
+import type { Assignment, AssignmentInput, GeneratedPaper } from './shared';
 
 const API_URL = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:4000';
 
